@@ -1,6 +1,6 @@
 
 import React,{useEffect,useState} from 'react';
-const API='http://'+window.location.hostname+':5000/api';
+const API='https://smarttap-backend.onrender.com/api';
 export default function App(){
  const [view,setView]=useState('customer'),[menu,setMenu]=useState([]),[cart,setCart]=useState({}),[name,setName]=useState(''),[mobile,setMobile]=useState(''),[otp,setOtp]=useState(''),[verified,setVerified]=useState(false),[demo,setDemo]=useState(''),[type,setType]=useState('DINE_IN'),[address,setAddress]=useState(''),[table,setTable]=useState('1'),[orders,setOrders]=useState([]),[msg,setMsg]=useState('');
  const loadMenu=()=>fetch(API+'/menu').then(r=>r.json()).then(setMenu).catch(()=>setMsg('Backend सुरू आहे का तपासा.'));
